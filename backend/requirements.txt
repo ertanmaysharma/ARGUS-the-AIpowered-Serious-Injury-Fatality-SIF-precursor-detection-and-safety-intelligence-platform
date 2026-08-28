@@ -1,0 +1,11 @@
+Flask==3.1.0
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.1.0
+Flask-JWT-Extended==4.7.1
+Flask-CORS==5.0.1
+SQLAlchemy==2.0.36
+PyJWT==2.10.1
+bcrypt==4.2.1
+python-dotenv==1.0.1
+gunicorn==23.0.0
+opencv-python-headless==4.10.0.84

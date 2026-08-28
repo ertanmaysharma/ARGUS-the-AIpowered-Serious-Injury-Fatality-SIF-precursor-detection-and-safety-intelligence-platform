@@ -1,0 +1,77 @@
+# ============================================
+# ARGUS — .gitignore
+# ============================================
+
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+secret.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+backend/venv/
+venv/
+.venv/
+env/
+
+# Flask
+instance/
+*.db
+*.sqlite3
+*.sqlite
+
+# Uploads & Reports (user data)
+uploads/*
+reports/*
+!uploads/.gitkeep
+!reports/.gitkeep
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Desktop.ini
+Thumbs.db
+
+# Docker
+docker/data/
+
+# Migrations (auto-generated, can be regenerated)
+# backend/migrations/
